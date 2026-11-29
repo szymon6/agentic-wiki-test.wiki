@@ -1,0 +1,6 @@
+# Wiki settings. The update-wiki and search-wiki skills read this file.
+#
+# mode: light | standard
+#   light    - Home, Getting Started, Configuration, Architecture, Glossary, API Reference
+#   standard - light, plus Guides and Contributing
+mode: standard
